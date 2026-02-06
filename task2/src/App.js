@@ -1,5 +1,6 @@
 import React from 'react';
 import ArticleManager from './ArticleManager'; // Импортируем ArticleManager
+import './App.css';
 
 function App() {
   return (
